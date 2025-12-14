@@ -3,7 +3,6 @@
 
 This repository contains my solutions for **[Advent of Code 2025](https://adventofcode.com/)**, implemented in **Rust**.
 
-- **Inputs / test cases:** `data/*.txt`
 - **Solutions:** `examples/`
 - **Run a solution:**
   ```bash
